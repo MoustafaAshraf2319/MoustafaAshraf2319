@@ -1,10 +1,8 @@
 # Hi, I'm Moustafa Ashraf 👋
 
-### Junior .NET Developer 
+### Junior .NET Developer
 
-I'm a Computer Science student at Zagazig University with a strong interest in building desktop applications using C# and SQL Server.
-
-I enjoy learning software engineering principles, writing clean code, and solving real-world problems through well-structured applications.
+Passionate about building desktop applications using C#, .NET WinForms, ADO.NET, and SQL Server. I enjoy designing clean architectures, writing maintainable code, and solving real-world business problems through software.
 
 ---
 
@@ -42,7 +40,7 @@ I enjoy learning software engineering principles, writing clean code, and solvin
 
 ### 🚗 Driver & Vehicle Licensing Department (DVLD)
 
-A desktop application that manages driving license services including:
+A desktop application for managing driver licensing services, including:
 
 * Driver & Person Management
 * License Issuance
@@ -53,24 +51,24 @@ A desktop application that manages driving license services including:
 * Driving Tests
 * User Management
 
-🔗 Repository: [https://github.com/MoustafaAshraf2319/DVLD-System]
+🔗 Repository: https://github.com/MoustafaAshraf2319/DVLD-System
 
 ---
 
 ### 🏦 Bank Management System
 
-A modular banking system built with C++ using Object-Oriented Programming.
+A modular banking system built with C++ using Object-Oriented Programming principles.
 
-Features include:
+Key features:
 
 * Client Management
-* Transactions
+* Transaction Processing
 * Currency Exchange
 * User Authentication
-* Permission Management
-* File-Based Storage
+* Permission-Based Access Control
+* File-Based Data Storage
 
-🔗 Repository: [https://github.com/MoustafaAshraf2319/Bank-Management-System-CPP]
+🔗 Repository: https://github.com/MoustafaAshraf2319/Bank-Management-System-CPP
 
 ---
 
@@ -86,5 +84,5 @@ Features include:
 
 ## 📫 Connect With Me
 
-* LinkedIn: <https://www.linkedin.com/in/moustafa-ashraf-778973329/>
-* Email: <moustafa.ashraf.dev@gmail.com>
+* LinkedIn: https://www.linkedin.com/in/moustafa-ashraf-778973329/
+* Email: [moustafa.ashraf.dev@gmail.com](mailto:moustafa.ashraf.dev@gmail.com)
