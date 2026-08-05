@@ -1,30 +1,90 @@
 # Hi, I'm Moustafa Ashraf 👋
 
-Junior .NET Developer from Egypt.
+### Junior .NET Developer | Computer Science Student
 
-I enjoy building desktop applications using C#, WinForms, ADO.NET, and SQL Server while focusing on clean architecture and object-oriented design.
+I'm a Computer Science student at Zagazig University with a strong interest in building desktop applications using C# and SQL Server.
 
-## Tech Stack
-- C#
-- C++
-- SQL Server
-- ADO.NET
-- WinForms
-- OOP
-- 3-Tier Architecture
-- Git & GitHub
+I enjoy learning software engineering principles, writing clean code, and solving real-world problems through well-structured applications.
 
-## Featured Projects
+---
+
+## 🛠 Tech Stack
+
+### Languages
+
+* C#
+* C++
+* SQL
+
+### Technologies
+
+* .NET WinForms
+* ADO.NET
+* SQL Server
+
+### Concepts
+
+* Object-Oriented Programming (OOP)
+* 3-Tier Architecture
+* Database Design
+* Data Structures
+
+### Tools
+
+* Visual Studio
+* SQL Server Management Studio (SSMS)
+* Git
+* GitHub
+
+---
+
+## 🚀 Featured Projects
 
 ### 🚗 Driver & Vehicle Licensing Department (DVLD)
-A desktop application for managing driving license services, applications, drivers, and licensing workflows.
+
+A desktop application that manages driving license services including:
+
+* Driver & Person Management
+* License Issuance
+* License Renewal
+* International Licenses
+* Detain & Release Licenses
+* Lost & Damaged License Replacement
+* Driving Tests
+* User Management
+
+🔗 Repository: [https://github.com/MoustafaAshraf2319/DVLD-System]
+
+---
 
 ### 🏦 Bank Management System
-A modular banking system built with C++ and OOP featuring authentication, permissions, transactions, and file-based storage.
 
-## Currently Learning
+A modular banking system built with C++ using Object-Oriented Programming.
 
-- C# Advanced
-- T-SQL
-- Data Structures & Algorithms
-- REST APIs
+Features include:
+
+* Client Management
+* Transactions
+* Currency Exchange
+* User Authentication
+* Permission Management
+* File-Based Storage
+
+🔗 Repository: [https://github.com/MoustafaAshraf2319/Bank-Management-System-CPP]
+
+---
+
+## 📚 Currently Learning
+
+* C# Advanced
+* T-SQL
+* Data Structures & Algorithms
+* ASP.NET Core
+* REST APIs
+
+---
+
+## 📫 Connect With Me
+
+* LinkedIn: <https://www.linkedin.com/in/moustafa-ashraf-778973329/>
+* Email: <moustafa.ashraf.dev@gmail.com>
