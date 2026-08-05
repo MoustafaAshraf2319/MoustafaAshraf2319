@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Moustafa Ashraf 👋
 
-<!--
-**MoustafaAshraf2319/MoustafaAshraf2319** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior .NET Developer from Egypt.
 
-Here are some ideas to get you started:
+I enjoy building desktop applications using C#, WinForms, ADO.NET, and SQL Server while focusing on clean architecture and object-oriented design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- C#
+- C++
+- SQL Server
+- ADO.NET
+- WinForms
+- OOP
+- 3-Tier Architecture
+- Git & GitHub
+
+## Featured Projects
+
+### 🚗 Driver & Vehicle Licensing Department (DVLD)
+A desktop application for managing driving license services, applications, drivers, and licensing workflows.
+
+### 🏦 Bank Management System
+A modular banking system built with C++ and OOP featuring authentication, permissions, transactions, and file-based storage.
+
+## Currently Learning
+
+- C# Advanced
+- T-SQL
+- Data Structures & Algorithms
+- REST APIs
