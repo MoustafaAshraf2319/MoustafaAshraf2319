@@ -1,6 +1,6 @@
 # Hi, I'm Moustafa Ashraf 👋
 
-### Junior .NET Developer | Computer Science Student
+### Junior .NET Developer 
 
 I'm a Computer Science student at Zagazig University with a strong interest in building desktop applications using C# and SQL Server.
 
