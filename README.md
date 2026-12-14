@@ -1,6 +1,6 @@
 # Hi, I'm Moustafa Ashraf 👋
 
-### Junior .NET Developer
+### .NET Developer
 
 Passionate about building desktop applications using C#, .NET WinForms, ADO.NET, and SQL Server. I enjoy designing clean architectures, writing maintainable code, and solving real-world business problems through software.
 
